@@ -1,6 +1,6 @@
 # Gearchive Privacy Policy
 
-Effective date: December 13, 2026
+Effective date: December 14, 2026
 
 [한국어](./)
 
@@ -12,7 +12,7 @@ Gearchive ("the app") keeps photos of your running and swimming gear and records
 | --- | --- | --- |
 | Workout records (start and end time, distance and average heart rate of runs and swims; notes and distance by swim stroke that you enter) | Read from Health Connect (read-only), or entered by you | Recording the gear used for each workout and calculating total shoe distance and gear use counts |
 | Running routes (location coordinates) | The device's GPS, when you start recording a run in the app | Calculating distance, drawing your routes on the map, the "Route" section of the record card, and the location used to look up weather |
-| Pools you add (name, lane length, location coordinates) | Entered by you. The location is the device's location at the moment you tap "Save current location" | Attaching the pool name to swim records, and asking whether to add a swim record when you open the app near that pool |
+| Pools you add (name, lane length, location coordinates) | Entered by you. The location is the device's location at the moment you tap "Save current location" | Attaching the pool name to swim records and showing how many swims you did at each pool. When you open the app near a pool, the time is noted on the device (deleted after 60 days) and that pool is attached to the swim record from around that time |
 | Photos (gear, yourself, race bibs, race certificates) | Photos you take or pick | Shown on the shoe rack, closet and race screens. Text in certificate photos is also read on the device to fill in the race name, date and result |
 | Gear and race details (name, brand, purchase date, price, event and result of running and swimming races, and so on) | Entered by you | Shown on screen and used in totals |
 
@@ -40,7 +40,7 @@ The app shows no ads and contains no analytics tools added by the developer, and
 
 ## 4. When you send information out yourself
 
-- **Share as image**: The app turns a record card into an image and passes it to the app you choose. You choose whether to include average heart rate, your photo, your note, distance by stroke and your route. Purchase prices are never included.
+- **Share as image**: The app turns a record card into an image and passes it to the app you choose. You choose whether to include average heart rate, your photo, your note, distance by stroke, the pool name and your route. Purchase prices are never included.
 - **Backup file**: A backup file created in Settings contains your workout records, photos, routes and saved pool locations as they are. You choose where to keep the file.
 
 ## 5. Permissions
