@@ -1,6 +1,6 @@
 # Gearchive Privacy Policy
 
-Effective date: December 14, 2026
+Effective date: December 19, 2026
 
 [한국어](./)
 
@@ -31,7 +31,7 @@ The app shows no ads and contains no analytics tools added by the developer, and
 | Recipient | Information sent | When | Purpose |
 | --- | --- | --- | --- |
 | Korea Meteorological Administration API Hub | The number of the 5 km grid cell that contains the starting point of your route, and the date and hour the workout started | When weather is fetched for a run recorded in the app | Showing temperature and wind on the record card |
-| OpenFreeMap (map service) | The map area shown on screen, and the IP address that comes with the connection | When you view the route map screen | Showing the background map |
+| OpenFreeMap (map service) | The map area shown on screen, and the IP address that comes with the connection | When you view the route map screen, or open a record card that has a route | Showing the background map |
 | Google (ML Kit) | Device information (manufacturer, model, OS version), app information (package name, version), device and per-installation identifiers, performance metrics, feature configuration (image format and resolution), input and output sizes, feature version, event types and error codes. The photos themselves are not sent | When the feature that removes the background of gear photos or the feature that reads text in certificate photos runs | Google's diagnostics and usage statistics (as part of providing on-device background removal and text recognition) |
 
 - Exact location coordinates, your routes and the locations of pools you add are never sent anywhere.
